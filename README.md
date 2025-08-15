@@ -2,6 +2,22 @@
 
 An interactive React-based chat application that lets you have conversations with AI personas of popular tech educators **Hitesh Choudhary** and **Piyush Garg**. Experience their unique teaching styles, humor, and expertise through AI-powered conversations.
 
+## Screenshots
+
+Below are a few screenshots showing the application:
+
+### Homepage
+
+![Homepage](src/assets/homepage.png)
+
+### Chat with Hitesh Choudhary Sir
+
+![Chat with Hitesh](src/assets/chatWithHiteshSir.png)
+
+### Chat with Piyush Garg Sir
+
+![Chat with Piyush](src/assets/chatWithPiyushSir.png)
+
 ## 🌟 Features
 
 ### 🎯 AI Personas
@@ -43,7 +59,7 @@ An interactive React-based chat application that lets you have conversations wit
 
 ### Frontend
 
-- **React 18** - Component-based UI framework
+- **React** - Component-based UI framework
 - **Vite** - Fast build tool and development server
 - **React Router DOM** - Client-side routing
 - **Tailwind CSS** - Utility-first CSS framework
@@ -173,14 +189,10 @@ Personas are defined in `src/data/personas.js` with:
 - **Personality Tones**: Modifies response style and approach
 - **Context Management**: Maintains conversation continuity
 
-
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **Hitesh Choudhary** - For inspiring countless developers and making coding accessible
 - **Piyush Garg** - For practical tech education and career guidance
-- **Google Gemini** - For providing advanced AI capabilities
-- **shadcn/ui** - For beautiful, accessible components
-- **Vercel** - For hosting and deployment platform
 
 ---
 
